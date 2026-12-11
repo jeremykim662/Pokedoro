@@ -4,6 +4,21 @@ Newest first. Updating never touches your save. 💾
 
 ---
 
+## 🎓 v1.1 — names, a move tutor and a livelier corner (December 2026)
+
+### 🎉 New
+- 🧑‍🏫 **Move Tutor.** Every 4 focus sessions a tutor comes by (Party tab). It can teach a move your Pokémon forgot, or one of its next moves early. Visits are saved until you use them.
+- ✏️ **It asks your name.** When you pick your partner the game asks your name, a nickname for your partner and your rival's name, like the real games. Your partner uses your name when it talks. Already playing? Settings → "Your name".
+- 😤 **A proper angry partner.** Get distracted and it puffs up, shakes, stamps its feet and steams, with new cheeky lines about the site you opened. It also likes you a little less each time, and a finished session wins it back.
+- 🏠 **Our Corner is alive.** Your Pokémon are bigger and wander around the room.
+
+### 🔧 Fixed
+- Pausing a break no longer lets you battle, cook and play forever. (thanks for finding that one!)
+- Pokémon in the Box and party list are all the same size now, no more tiny Diglett.
+- The angry reaction no longer resets every time the next video starts.
+
+---
+
 ## ⚡ v1.0 — the big polish (November 2026)
 
 ### 🎉 New
